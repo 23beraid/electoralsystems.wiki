@@ -1,6 +1,7 @@
 Welcome to the electoralsystems wiki!
 
-If you had any questions, I hope they are answered here.
+If you had any questions, I hope they are answered here.  
+
 Who is SAMEER?  
 
 >SAMEER is the name of the discord bot used to run the HIC electoral simulation.  
